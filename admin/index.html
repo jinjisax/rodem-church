@@ -5,6 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
   <title>로뎀나무교회 관리</title>
+  <script>
+    /* 휴대폰으로 들어오면 휴대폰용 앱(app/)으로 보냅니다. PC 화면을 쓰려면 주소 끝에 ?pc=1 */
+    (function () {
+      var h = location.hash;
+      /* 휴대폰 앱에서 시작한 로그인이 이 주소로 돌아온 경우, 앱으로 넘겨 줍니다 */
+      try {
+        var p = JSON.parse(localStorage.getItem('rodem-app-pkce'));
+        if (p && /[?&](code|error)=/.test(location.search) && Date.now() - p.at < 10 * 60 * 1000 &&
+            decodeURIComponent(location.search).indexOf(p.nonce) >= 0) { location.replace('app/' + location.search); return; }
+      } catch (e) { /* 무시 */ }
+      var phone = window.matchMedia('(max-width: 800px) and (pointer: coarse)').matches;
+      if (phone && !location.search && (!h || h === '#/')) location.replace('app/');
+    })();
+  </script>
 </head>
 <body>
   <!-- 큰 사진 자동 축소 (사진을 올릴 때만 동작) -->
