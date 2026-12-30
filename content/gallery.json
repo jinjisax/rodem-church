@@ -1,32 +1,36 @@
 {
-    "items":  [
-                  {
-                      "image":  "assets/img/uploads/gallery-1.jpg",
-                      "caption":  ""
-                  },
-                  {
-                      "image":  "assets/img/uploads/gallery-2.jpg",
-                      "caption":  ""
-                  },
-                  {
-                      "image":  "assets/img/uploads/gallery-3.jpg",
-                      "caption":  ""
-                  },
-                  {
-                      "image":  "assets/img/uploads/gallery-4.jpg",
-                      "caption":  ""
-                  },
-                  {
-                      "image":  "assets/img/uploads/gallery-5.jpg",
-                      "caption":  ""
-                  },
-                  {
-                      "image":  "assets/img/uploads/gallery-6.jpg",
-                      "caption":  ""
-                  },
-                  {
-                      "image":  "assets/img/uploads/gallery-7.jpg",
-                      "caption":  ""
-                  }
-              ]
+  "items": [
+    {
+      "image": "/assets/img/uploads/gallery-my9qayld-1.jpg",
+      "caption": ""
+    },
+    {
+      "image": "assets/img/uploads/gallery-1.jpg",
+      "caption": ""
+    },
+    {
+      "image": "assets/img/uploads/gallery-2.jpg",
+      "caption": ""
+    },
+    {
+      "image": "assets/img/uploads/gallery-3.jpg",
+      "caption": ""
+    },
+    {
+      "image": "assets/img/uploads/gallery-4.jpg",
+      "caption": ""
+    },
+    {
+      "image": "assets/img/uploads/gallery-5.jpg",
+      "caption": ""
+    },
+    {
+      "image": "assets/img/uploads/gallery-6.jpg",
+      "caption": ""
+    },
+    {
+      "image": "assets/img/uploads/gallery-7.jpg",
+      "caption": ""
+    }
+  ]
 }
